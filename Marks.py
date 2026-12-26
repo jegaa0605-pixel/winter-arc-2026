@@ -14,3 +14,8 @@ if average >= 90: grade = "O" elif average >= 75: grade = "A" elif average = 50:
 grade = "B"
 
 grade = "Fail"
+
+
+
+print("Name:", name) print("Total:", total) print(" Average:", average) print("Grade:", grade
+
